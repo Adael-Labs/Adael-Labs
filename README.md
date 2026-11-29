@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://imgur.com/a/m5VPQ71" width="100%"/>
+  <img src="https://i.imgur.com/8Riqbrp.png" width="100%"/>
 </div>
 
 ### 👨🏻‍💻 Sobre mí
