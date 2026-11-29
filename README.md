@@ -23,21 +23,21 @@
 #### 💻 Lenguajes de Programación
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,py,js,java,c,cpp,r" />
+    <img src="https://skillicons.dev/icons?i=cs,py,js,java,c,cpp" />
   </a>
 </p>
 
 #### 🌐 Desarrollo Web & Frameworks
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,django,flask,bootstrap" />
+    <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,django,flask,bootstrap,wordpress" />
   </a>
 </p>
 
 #### ⚙️ Entornos, Control de Versiones & Diseño Gráfico
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,md,ai,ps" />
+    <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,ai,ps,figma" />
   </a>
 </p>
 
