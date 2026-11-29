@@ -58,6 +58,7 @@
 
 ### 🤝🏻 Conecta conmigo
 
+<div align="center">
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cristopher.vasquez2@virginiogomez.cl&su=Contacto%20desde%20GitHub" target="_blank">
   <img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
