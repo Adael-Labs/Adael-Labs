@@ -58,10 +58,9 @@
 
 ### 🤝🏻 Conecta conmigo
 
-<div align="center">
-  <a href="mailto:cristopher.vasquez2@virginiogomez.cl">
-    <img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+<a href="mailto:cristopher.vasquez2@virginiogomez.cl?subject=Contacto%20desde%20GitHub&body=Hola%20Cris,%20vi%20tu%20perfil%20de%20GitHub%20y%20me%20gustaría%20conversar%20contigo.">
+  <img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
   <a href="https://www.instagram.com/adael.28/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
