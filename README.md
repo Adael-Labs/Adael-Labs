@@ -1,66 +1,96 @@
-![Aditya Vikram Singh Banner](https://i.imgur.com/8Riqbrp.png)
 
-<img alt="Night Coding" src="./assets/Hand%20Wave.gif" width='40' align="left"/><h2>Hola a todos, Soy Cris</h2>
 
-<!-- ## 👋 &nbsp;¡Hola! Soy Cris -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05122A,100:1E3A8A&height=200&section=header&text=Hola%20a%20todos,%20soy%20Cris%20👋&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Estudiante%20de%20Ingeniería%20en%20Informática%20|%20Desarrollador%20&%20Diseñador&descAlignY=60&descSize=16" width="100%"/>
+</div>
 
-### 👨🏻‍💻 &nbsp;Sobre mí
+### 👨🏻‍💻 Sobre mí
 
-💡 &nbsp;Me gusta explorar nuevas tecnologías y desarrollar soluciones de software.\
-🎓 &nbsp;Actualmente estoy estudiando Ingeniería en Informática en el Instituto Profesional Virginio Gómez.\
-🌱 &nbsp;Estoy encaminado a aprender más sobre Inteligencia Artificial, Diseño de Sistemas y Arquitectura en la Nube.\
-✍️ &nbsp;En mi tiempo libre, me dedico al diseño gráfico y diseño de tatto.\
-💬 &nbsp;No dudes en contactarme para consultoría y voluntariado, o simplemente para tener una conversación interesante.\
-✉️ &nbsp;Puedes enviarme un correo electrónico a cristopher.vasquez2@virginiogomez.cl. Intentaré responderte lo antes posible.\
-📄 &nbsp;Aquí agregaré mi currículum cuando tenga uno!
+<img align="right" alt="Coding" width="320" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif">
 
-<img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
+- 💡 Me apasiona explorar nuevas tecnologías y desarrollar soluciones de software eficientes.
+- 🎓 Actualmente estudio **Ingeniería en Informática** en el *Instituto Profesional Virginio Gómez*.
+- 🌱 Enfocado en aprender más sobre **Inteligencia Artificial**, **Diseño de Sistemas** y **Arquitectura en la Nube**.
+- ✍️ En mi tiempo libre me dedico al **diseño gráfico** y al **diseño de tatuajes**.
+- 💬 Abierto a colaborar en proyectos, consultoría, voluntariado o simplemente charlar sobre tecnología y arte.
+- ✉️ Contáctame directo a mi correo: [cristopher.vasquez2@virginiogomez.cl](mailto:cristopher.vasquez2@virginiogomez.cl)
+- 📄 *Currículum en construcción (próximamente disponible aquí).*
 
-### 🛠 &nbsp;En Práctica
-![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=unity&logoColor=white)&nbsp;
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=Java&logoColor=FFA518)&nbsp;
-![C](https://img.shields.io/badge/-C-05122A?style=flat&logo=C&logoColor=A8B9CC)&nbsp;
-![C++](https://img.shields.io/badge/-C++-05122A?style=flat&logo=C%2B%2B&logoColor=00599C)&nbsp;
-![R (Statistics)](https://img.shields.io/badge/-R-05122A?style=flat&logo=R&logoColor=276DC3)\
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![Django](https://img.shields.io/badge/-Django-05122A?style=flat&logo=django&logoColor=092E20)&nbsp;
-![Flask](https://img.shields.io/badge/-Flask-05122A?style=flat&logo=flask)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)\
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)\
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![RStudio](https://img.shields.io/badge/-RStudio-05122A?style=flat&logo=rstudio)&nbsp;
-![Eclipse](https://img.shields.io/badge/-Eclipse-05122A?style=flat&logo=eclipse-ide&logoColor=2C2255)\
-![Illustrator](https://img.shields.io/badge/-Illustrator-05122A?style=flat&logo=adobe-illustrator)&nbsp;
-![Photoshop](https://img.shields.io/badge/-Photoshop-05122A?style=flat&logo=adobe-photoshop)&nbsp;
-![InDesign](https://img.shields.io/badge/-InDesign-05122A?style=flat&logo=adobe-indesign)
+<br clear="right"/>
 
-### ⚙️ &nbsp;GitHub Analytics
+---
 
-<p align="center">
-<a href="https://github.com/Adael-Labs">
-  <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Adael-Labs&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Adael-Labs&layout=compact&langs_count=8&theme=algolia"/>
-</a>
-</p>
+### 🛠 Stack Tecnológico & Herramientas
 
-### 🤝🏻 &nbsp;Connect with Me
+#### 💻 Lenguajes de Programación
+![Python](https://img.shields.io/badge/Python-05122A?style=for-the-badge&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-05122A?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-05122A?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Java](https://img.shields.io/badge/Java-05122A?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![C#](https://img.shields.io/badge/C%23-05122A?style=for-the-badge&logo=csharp&logoColor=239120)
+![C](https://img.shields.io/badge/C-05122A?style=for-the-badge&logo=c&logoColor=A8B9CC)
+![C++](https://img.shields.io/badge/C++-05122A?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+![PHP](https://img.shields.io/badge/PHP-05122A?style=for-the-badge&logo=php&logoColor=777BB4)
+![SQL](https://img.shields.io/badge/SQL-05122A?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![R](https://img.shields.io/badge/R-05122A?style=for-the-badge&logo=r&logoColor=276DC3)
 
-<p align="center">
-<a href="https://www.adityavsingh.com"><img src=" https://img.shields.io/badge/-adityavsingh.com-3423A6?style=flat&logo=Google-Chrome&logoColor=white"/></a>
-<a href="https://linkedin.com/in/AVS1508"><img src=" https://img.shields.io/badge/-Aditya%20Vikram%20Singh-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="cristopher.vasquez2@virginiogomez.cl"><img src="https://img.shields.io/badge/-Correo-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/adael.28/"><img src="https://img.shields.io/badge/-Adael.28-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-<a href="https://www.facebook.com/cristopher.sandoval.906010"><img src="https://img.shields.io/badge/-Adael.28-1877F2?style=flat&logo=Facebook&logoColor=white"/></a>
-<a href="https://www.pinterest.ca/AVS1508"><img src=" https://img.shields.io/badge/-@AVS1508-BD081C?style=flat&logo=Pinterest&logoColor=white"/></a>
-<a href="https://www.behance.net/AVS1508"><img src=" https://img.shields.io/badge/-@AVS1508-1769FF?style=flat&logo=Behance&logoColor=white"/></a>
-</p>
+#### 🌐 Desarrollo Web, Frameworks & Bases de Datos
+![HTML5](https://img.shields.io/badge/HTML5-05122A?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-05122A?style=for-the-badge&logo=css3&logoColor=1572B6)
+![React](https://img.shields.io/badge/React-05122A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-05122A?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Django](https://img.shields.io/badge/Django-05122A?style=for-the-badge&logo=django&logoColor=092E20)
+![Flask](https://img.shields.io/badge/Flask-05122A?style=for-the-badge&logo=flask&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-05122A?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-05122A?style=for-the-badge&logo=tailwind-css&logoColor=38B2AC)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-05122A?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-05122A?style=for-the-badge&logo=mongodb&logoColor=47A248)
 
------
+#### ⚙️ Entornos, Control de Versiones & Diseño Gráfico
+![Git](https://img.shields.io/badge/Git-05122A?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-05122A?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-05122A?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC)
+![Eclipse](https://img.shields.io/badge/Eclipse-05122A?style=for-the-badge&logo=eclipseide&logoColor=2C2255)
+![RStudio](https://img.shields.io/badge/RStudio-05122A?style=for-the-badge&logo=rstudio&logoColor=75AADB)
+![Markdown](https://img.shields.io/badge/Markdown-05122A?style=for-the-badge&logo=markdown&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-05122A?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00)
+![Photoshop](https://img.shields.io/badge/Photoshop-05122A?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF)
+![InDesign](https://img.shields.io/badge/InDesign-05122A?style=for-the-badge&logo=adobeindesign&logoColor=FF3366)
+![Figma](https://img.shields.io/badge/Figma-05122A?style=for-the-badge&logo=figma&logoColor=F24E1E)
 
+---
+
+### 📊 Estadísticas de GitHub
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Adael-Labs&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adael-Labs&layout=compact&langs_count=10&theme=tokyonight&hide_border=true"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adael-Labs&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adael-Labs&theme=tokyo-night&hide_border=true&area=true" width="95%"/>
+</div>
+
+---
+
+### 🤝🏻 Conecta conmigo
+
+<div align="center">
+  <a href="mailto:cristopher.vasquez2@virginiogomez.cl">
+    <img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.instagram.com/adael.28/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+  <a href="https://www.facebook.com/cristopher.sandoval.906010" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
+  </a>
+  <!-- Reemplaza "tu-usuario" cuando tengas tu LinkedIn o Behance listo -->
+  <a href="https://www.linkedin.com/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</div>
