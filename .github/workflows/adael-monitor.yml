@@ -1,1 +1,45 @@
 
+name: ADAEL Development Monitor
+
+on:
+  schedule:
+    - cron: '23 09 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: adael-development-monitor
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+
+      - name: Tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Generate real SVG
+        env:
+          ADAEL_STATS_TOKEN: ${{ secrets.ADAEL_STATS_TOKEN }}
+        run: python3 scripts/adael_monitor.py --user Adael-Labs --output assets/adael-monitor.svg
+
+      - name: Commit and publish
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/adael-monitor.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m 'chore: update ADAEL development monitor'
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
