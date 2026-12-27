@@ -75,9 +75,6 @@ Actualmente estoy fortaleciendo mis competencias en arquitectura de software, ba
 
 ## 05 / Actividad de desarrollo
 
-
-## 05 / Actividad de desarrollo
-
 <div align="center">
   <img src="./assets/adael-monitor.svg" width="100%" alt="ADAEL Development Monitor"/>
 </div>
