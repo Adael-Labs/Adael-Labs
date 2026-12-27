@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./assets/banner.webp" width="100%" alt="Cristopher Vásquez Sandoval"/>
+  <img src="./banner.png" width="100%" alt="Cristopher Vásquez Sandoval"/>
 </div>
 
 <div align="center">
