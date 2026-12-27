@@ -75,17 +75,13 @@ Actualmente estoy fortaleciendo mis competencias en arquitectura de software, ba
 
 ## 05 / Actividad de desarrollo
 
+
+## 05 / Actividad de desarrollo
+
 <div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Adael-Labs&show_icons=true&hide_border=true&bg_color=09090F&title_color=A855F7&icon_color=A855F7&text_color=D9E5FF&locale=es&hide_rank=true"/>
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adael-Labs&layout=compact&hide_border=true&bg_color=09090F&title_color=A855F7&text_color=D9E5FF&langs_count=6&locale=es"/>
-
-  <br/><br/>
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adael-Labs&bg_color=09090F&color=D9E5FF&line=A855F7&point=FF168D&area=true&area_color=211336&hide_border=true&custom_title=Development%20Activity"/>
-
+  <img src="./assets/adael-monitor.svg" width="100%" alt="ADAEL Development Monitor"/>
 </div>
+
 
 ## 06 / Contacto
 
