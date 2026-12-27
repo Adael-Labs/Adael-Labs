@@ -1,74 +1,100 @@
-<div align="center">
-  <img src="https://i.imgur.com/8Riqbrp.png" width="100%"/>
-</div>
-
-### 👨🏻‍💻 Sobre mí
-
-<img align="right" alt="Coding" width="320" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif">
-
-- 💡 Me apasiona explorar nuevas tecnologías y desarrollar soluciones de software eficientes.
-- 🎓 Actualmente estudio **Ingeniería en Informática** en el *Instituto Profesional Virginio Gómez*.
-- 🌱 Enfocado en aprender más sobre **Inteligencia Artificial**, **Diseño de Sistemas** y **Arquitectura en la Nube**.
-- ✍️ En mi tiempo libre me dedico al **diseño gráfico** y al **diseño de tatuajes**.
-- 💬 Abierto a colaborar en proyectos, consultoría, voluntariado o simplemente charlar sobre tecnología y arte.
-- ✉️ Contáctame directo a mi correo: [cristopher.vasquez2@virginiogomez.cl](mailto:cristopher.vasquez2@virginiogomez.cl)
-- 📄 *Currículum en construcción (próximamente disponible aquí).*
-
-<br clear="right"/>
-
----
-
-### 🛠 Stack Tecnológico & Herramientas
-
-#### 💻 Lenguajes de Programación
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,py,js,java,c,cpp,kotlin" />
-  </a>
-</p>
-
-#### 🌐 Desarrollo Web & Frameworks
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,django,flask,bootstrap,wordpress" />
-  </a>
-</p>
-
-#### ⚙️ Entornos, Control de Versiones & Diseño Gráfico
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,ai,ps,figma" />
-  </a>
-</p>
-
----
-
-### 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Adael-Labs&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adael-Labs&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+  <img src="./assets/banner.webp" width="100%" alt="Cristopher Vásquez Sandoval"/>
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adael-Labs&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+  <a href="mailto:cristopher.vasquez2@virginiogomez.cl">
+    <img src="https://img.shields.io/badge/CONTACTO-09090F?style=for-the-badge&logo=gmail&logoColor=A855F7"/>
+  </a>
+  <a href="https://github.com/Adael-Labs">
+    <img src="https://img.shields.io/badge/GITHUB-09090F?style=for-the-badge&logo=github&logoColor=A855F7"/>
+  </a>
+
 </div>
+
+## 01 / Sobre mí
+
+Soy Cristopher Vásquez Sandoval, estudiante de Ingeniería en Informática en el Instituto Profesional Virginio Gómez, Chile.
+
+Desarrollo proyectos tecnológicos orientados a resolver problemas reales, combinando desarrollo de software, soporte TI, diseño digital e inteligencia artificial aplicada.
+
+Actualmente estoy fortaleciendo mis competencias en arquitectura de software, bases de datos, infraestructura tecnológica y automatización.
+
+> Desarrollo, diseño y tecnología con un propósito.
+
+## 02 / Proyectos destacados
+
+| Proyecto | Descripción | Tecnologías |
+| :--- | :--- | :--- |
+| **TMG Gestión Retroexcavadora** | Aplicación Android para la gestión operativa y financiera de maquinaria. | Kotlin · Room · SQLite |
+| **ADAEL Labs** | Portafolio profesional con interfaces interactivas y diseño personalizado. | React · TypeScript · GSAP |
+| [**Cyberpunk Interactive Wallpaper**](https://github.com/Adael-Labs/cyberpunk-interactive-wallpaper) | Experiencia visual interactiva inspirada en la estética cyberpunk. | Desarrollo web · Diseño interactivo |
+
+## 03 / Tecnologías y herramientas
+
+<table align="center">
+  <tr>
+    <td width="50%" align="center">
+      <strong>Desarrollo de software</strong>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=js,ts,py,kotlin,cs,java&perline=6"/>
+      <br/><br/>
+    </td>
+    <td width="50%" align="center">
+      <strong>Desarrollo web</strong>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,django,flask&perline=6"/>
+      <br/><br/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <strong>Herramientas de desarrollo</strong>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&perline=6"/>
+      <br/><br/>
+    </td>
+    <td align="center">
+      <strong>Diseño digital</strong>
+      <br/><br/>
+      <img src="https://skillicons.dev/icons?i=figma,ps,ai&perline=6"/>
+      <br/><br/>
+    </td>
+  </tr>
+</table>
+
+## 04 / Áreas de interés y formación
+
+- Desarrollo y arquitectura de software.
+- Inteligencia artificial aplicada y automatización.
+- Bases de datos y gestión de información.
+- Infraestructura, redes y soporte TI.
+- Diseño de interfaces y experiencia de usuario.
+
+## 05 / Actividad de desarrollo
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Adael-Labs&show_icons=true&hide_border=true&bg_color=09090F&title_color=A855F7&icon_color=A855F7&text_color=D9E5FF&locale=es&hide_rank=true"/>
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adael-Labs&layout=compact&hide_border=true&bg_color=09090F&title_color=A855F7&text_color=D9E5FF&langs_count=6&locale=es"/>
+
+  <br/><br/>
+
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Adael-Labs&bg_color=09090F&color=D9E5FF&line=A855F7&point=FF168D&area=true&area_color=211336&hide_border=true&custom_title=Development%20Activity"/>
+
+</div>
+
+## 06 / Contacto
+
+Disponible para conversar sobre tecnología, oportunidades profesionales y colaboración en proyectos.
+
+**Correo:** [cristopher.vasquez2@virginiogomez.cl](mailto:cristopher.vasquez2@virginiogomez.cl)
 
 ---
 
-### 🤝🏻 Conecta conmigo
-
 <div align="center">
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=cristopher.vasquez2@virginiogomez.cl&su=Contacto%20desde%20GitHub" target="_blank">
-  <img src="https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-  <a href="https://www.instagram.com/adael.28/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-  <a href="https://www.facebook.com/cristopher.sandoval.906010" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+  <sub>ADAEL LABS — DEVELOPMENT / TECHNOLOGY / DESIGN</sub>
 </div>
