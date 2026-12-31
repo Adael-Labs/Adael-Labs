@@ -8,7 +8,7 @@
 <text x="24" y="73" fill="#B78CFF" font-size="12" font-weight="400" text-anchor="start" font-family="ui-monospace,Consolas,monospace">GITHUB  /  @Adael-Labs</text>
 <rect x="752" y="24" width="184" height="30" rx="5" fill="#171121" stroke="#38264B"/>
 <text x="844" y="43" fill="#51D9DA" font-size="12" font-weight="700" text-anchor="middle" font-family="ui-monospace,Consolas,monospace">GITHUB GRAPHQL</text>
-<text x="936" y="73" fill="#B4ABCA" font-size="12" font-weight="400" text-anchor="end" font-family="ui-monospace,Consolas,monospace">2025-12-31 — 2026-12-30</text>
+<text x="936" y="73" fill="#B4ABCA" font-size="12" font-weight="400" text-anchor="end" font-family="ui-monospace,Consolas,monospace">2026-01-01 — 2026-12-31</text>
 <rect x="24" y="90" width="219" height="91" rx="7" fill="#171121" stroke="#38264B"/>
 <rect x="36" y="102" width="3" height="15" rx="1" fill="#B78CFF" stroke="none"/>
 <text x="47" y="114" fill="#B4ABCA" font-size="12" font-weight="700" text-anchor="start" font-family="Arial,Helvetica,sans-serif">CONTRIBUCIONES</text>
@@ -34,7 +34,6 @@
 <text x="24" y="265" fill="#B4ABCA" font-size="9" font-weight="400" text-anchor="start" font-family="ui-monospace,Consolas,monospace">LUN</text>
 <text x="24" y="291" fill="#B4ABCA" font-size="9" font-weight="400" text-anchor="start" font-family="ui-monospace,Consolas,monospace">MIÉ</text>
 <text x="24" y="317" fill="#B4ABCA" font-size="9" font-weight="400" text-anchor="start" font-family="ui-monospace,Consolas,monospace">VIE</text>
-<rect x="64.00" y="281" width="13.00" height="10" rx="2" fill="#21182D"><title>2025-12-31: 0 contribuciones</title></rect>
 <text x="64.0" y="234" fill="#B4ABCA" font-size="10" font-weight="400" text-anchor="start" font-family="ui-monospace,Consolas,monospace">ENE</text>
 <rect x="64.00" y="294" width="13.00" height="10" rx="2" fill="#21182D"><title>2026-01-01: 0 contribuciones</title></rect>
 <rect x="64.00" y="307" width="13.00" height="10" rx="2" fill="#21182D"><title>2026-01-02: 0 contribuciones</title></rect>
@@ -411,6 +410,7 @@
 <rect x="907.77" y="255" width="13.00" height="10" rx="2" fill="#21182D"><title>2026-12-28: 0 contribuciones</title></rect>
 <rect x="907.77" y="268" width="13.00" height="10" rx="2" fill="#21182D"><title>2026-12-29: 0 contribuciones</title></rect>
 <rect x="907.77" y="281" width="13.00" height="10" rx="2" fill="#21182D"><title>2026-12-30: 0 contribuciones</title></rect>
+<rect x="907.77" y="294" width="13.00" height="10" rx="2" fill="#21182D"><title>2026-12-31: 0 contribuciones</title></rect>
 <text x="64" y="350" fill="#B4ABCA" font-size="11" font-weight="400" text-anchor="start" font-family="Arial,Helvetica,sans-serif">Menos</text>
 <rect x="105" y="340" width="10" height="10" rx="2" fill="#21182D" stroke="none"/>
 <rect x="119" y="340" width="10" height="10" rx="2" fill="#45296B" stroke="none"/>
